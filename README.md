@@ -14,10 +14,7 @@ Capture live packets and identify protocols using Wireshark on Linux.
 
 ## Sample Packet Details
 - DNS query to `google.com` from `192.168.1.10`
-- TCP handshake between local host and `93.184.216.34`
-
-## Screenshots
-*(Optional: Add screenshots showing filters and packet details)*
+- TCP handshake between local host 
 
 ## Insights
 Learned how to filter traffic, inspect headers, and differentiate protocols.
